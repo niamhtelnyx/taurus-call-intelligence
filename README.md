@@ -23,15 +23,20 @@
 ## Logo & Visual Identity
 
 ### **Primary Logo**
-```
-♉ TAURUS
-```
+![Taurus Logo](taurus-logo.png)
+
+**Official Logo**: Glowing white Taurus symbol on starry night background
 
 ### **Logo Variations**
-- **Full**: ♉ Taurus Call Intelligence
-- **Short**: ♉ Taurus  
-- **Icon Only**: ♉
-- **Text Only**: TAURUS
+- **Full Logo**: Starry background version (primary)
+- **Icon Only**: White Taurus symbol on transparent background
+- **Monochrome**: Single color versions for different contexts
+- **Text Companion**: "TAURUS" in Inter Bold when text is needed
+
+### **Logo Files**
+- `taurus-logo.png` - Full starry background version (primary)
+- `taurus-icon.svg` - Icon only, scalable vector (to be created)
+- `taurus-logo-light.png` - Version for dark backgrounds (to be created)
 
 ### **Logo Usage**
 - Slack notifications
